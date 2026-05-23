@@ -1,0 +1,16 @@
+[project]
+name = "backend"
+version = "0.1.0"
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi",
+    "uvicorn[standard]",
+    "anthropic",
+    "pandas",
+    "numpy",
+    "python-dotenv",
+    "pydantic",
+]
+
+[tool.ruff]
+line-length = 100
